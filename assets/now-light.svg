@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="250" viewBox="0 0 920 250" role="img" aria-label="ตอนนี้ของสหรัฐ ยกทวน">
+  <rect width="920" height="250" rx="20" fill="#F7F1E6" stroke="#D9CBB6"/>
+  <rect x="0" y="0" width="14" height="250" rx="7" fill="#1E4A38"/>
+  <text x="42" y="48" fill="#1E4A38" font-family="Georgia, serif" font-size="15" letter-spacing="2">ตอนนี้</text>
+  <text x="42" y="92" fill="#1B2421" font-family="Georgia, serif" font-size="28">ลิก · อายุ 22 · ประเทศไทย</text>
+  <text x="42" y="132" fill="#3F3830" font-family="Georgia, serif" font-size="18">พนักงานร้านสะดวกซื้อ</text>
+  <text x="42" y="164" fill="#3F3830" font-family="Georgia, serif" font-size="18">กำลังเรียน Python และ AI</text>
+  <text x="42" y="208" fill="#C9842A" font-family="Georgia, serif" font-size="18">คติประจำใจ: อย่ายอมแพ้</text>
+  <rect x="640" y="36" width="240" height="178" rx="16" fill="#1E4A38"/>
+  <text x="664" y="78" fill="#E7C27A" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13">AFTER SHIFT</text>
+  <text x="664" y="118" fill="#F7F1E6" font-family="Georgia, serif" font-size="20">เงิน</text>
+  <text x="664" y="148" fill="#F7F1E6" font-family="Georgia, serif" font-size="20">ตารางกะ</text>
+  <text x="664" y="178" fill="#F7F1E6" font-family="Georgia, serif" font-size="20">ขายหน้าร้าน</text>
+</svg>

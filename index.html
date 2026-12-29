@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="สหรัฐ ยกทวน หรือลิก ทำงานร้านสะดวกซื้อ และกำลังเรียน Python กับ AI">
+  <title>ลิก · สหรัฐ ยกทวน</title>
+  <link rel="icon" href="./assets/portrait.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500;6..72,650&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --paper: #f3ebdd;
+      --ink: #1b2421;
+      --muted: #5c5348;
+      --forest: #1e4a38;
+      --amber: #c9842a;
+      --card: #f7f1e6;
+      --line: #d9cbb6;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --paper: #121916;
+        --ink: #f3ebdd;
+        --muted: #c9bba8;
+        --forest: #8fbf9a;
+        --amber: #e0a24a;
+        --card: #17211c;
+        --line: #314039;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "IBM Plex Sans Thai", sans-serif;
+      line-height: 1.65;
+    }
+    a { color: var(--forest); }
+    .page { max-width: 920px; margin: 0 auto; padding: 28px 20px 72px; }
+    header {
+      display: grid;
+      grid-template-columns: 88px 1fr;
+      gap: 18px;
+      align-items: center;
+      padding-bottom: 22px;
+      border-bottom: 3px solid var(--forest);
+    }
+    header img { width: 88px; height: 88px; object-fit: cover; border-radius: 18px; }
+    .kicker { margin: 0; color: var(--amber); letter-spacing: 0.12em; font-size: 0.82rem; }
+    h1, h2 { font-family: Newsreader, "IBM Plex Sans Thai", serif; font-weight: 650; }
+    h1 { margin: 4px 0 0; font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.1; }
+    h2 { margin: 42px 0 12px; font-size: 1.7rem; }
+    .lead { margin: 18px 0 0; max-width: 42rem; color: var(--muted); }
+    .now {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-top: 22px;
+    }
+    .now div, .work, .contact a {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+    }
+    .now div { padding: 14px 16px; }
+    .now span { display: block; color: var(--muted); font-size: 0.85rem; }
+    .work { padding: 16px 18px; margin-top: 12px; }
+    .work h3 { margin: 0 0 6px; font-size: 1.15rem; }
+    .work p { margin: 0 0 8px; color: var(--muted); }
+    .contact { display: grid; gap: 10px; }
+    .contact a {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 16px;
+      text-decoration: none;
+      color: var(--ink);
+    }
+    .contact span { color: var(--muted); }
+    footer { margin-top: 42px; color: var(--muted); font-size: 0.92rem; }
+    @media (max-width: 700px) {
+      header, .now { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header>
+      <img src="./assets/portrait.jpg" alt="รูปโปรไฟล์ของสหรัฐ ยกทวน">
+      <div>
+        <p class="kicker">SHIFT NOTES</p>
+        <h1>สหรัฐ ยกทวน</h1>
+      </div>
+    </header>
+
+    <p class="lead">เรียกผมว่าลิกได้ครับ อายุ 22 ปี ทำงานร้านสะดวกซื้อ หลังเลิกกะจึงฝึกเขียนโค้ด และกำลังเรียน Python กับ AI งานที่ทำส่วนใหญ่เป็นเว็บภาษาไทยสำหรับเรื่องใกล้ตัว เช่น เงิน ตารางกะ และการขายหน้าร้าน</p>
+
+    <section class="now" aria-label="ตอนนี้">
+      <div><span>ชื่อเล่น</span>ลิก</div>
+      <div><span>งานประจำ</span>ร้านสะดวกซื้อ</div>
+      <div><span>กำลังเรียน</span>Python และ AI</div>
+    </section>
+
+    <h2>ของที่เปิดใช้ได้</h2>
+    <article class="work">
+      <h3>Saharat Labs</h3>
+      <p>เว็บไซต์ของ Saharat Labs รวม AI agents เครื่องมือ และการทดลองแบบ local-first</p>
+      <a href="https://saharatyokthuan.github.io/Saharat-labs.github.io/">เปิดเว็บ</a>
+    </article>
+    <article class="work">
+      <h3>budgetctrl</h3>
+      <p>บันทึกรายรับรายจ่าย งบประมาณ หนี้สิน เป้าหมายออม และรายการประจำ เก็บข้อมูลในเครื่อง</p>
+      <a href="https://saharatyokthuan.github.io/budgetctrl/">เปิดเว็บ</a>
+    </article>
+    <article class="work">
+      <h3>shiftmate</h3>
+      <p>จัดตารางงานรายสัปดาห์ จัดการพนักงานกับผลัด และนำเข้าหรือส่งออก JSON, CSV, XLSX</p>
+      <a href="https://saharatyokthuan.github.io/shiftmate/">เปิดเว็บ</a>
+    </article>
+    <article class="work">
+      <h3>pos-mobile</h3>
+      <p>ระบบขายหน้าร้านบนมือถือ ทำงานในเบราว์เซอร์ และมี FastAPI กับ Docker ให้เลือกรัน</p>
+      <a href="https://saharatyokthuan.github.io/pos-mobile/">เปิดเว็บ</a>
+    </article>
+    <article class="work">
+      <h3>python-lessons</h3>
+      <p>คอร์ส Python สู่การวิเคราะห์ข้อมูล 5 บท พร้อมแบบฝึกหัดและเฉลย</p>
+      <a href="https://saharatyokthuan.github.io/python-lessons/">เปิดเว็บ</a>
+    </article>
+    <article class="work">
+      <h3>python</h3>
+      <p>เว็บเรียน Python สำหรับผู้เริ่มต้น ภาษาไทย ตั้งแต่ตัวแปรจนถึงโครงสร้างข้อมูล</p>
+      <a href="https://saharatyokthuan.github.io/python/">เปิดเว็บ</a>
+    </article>
+    <article class="work">
+      <h3>money-app</h3>
+      <p>จดรายรับรายจ่าย พิมพ์รายการแล้วระบบแยกหมวดให้ และจดผ่าน Claude ด้วย MCP ได้</p>
+      <a href="https://github.com/saharatyokthuan/money-app">ดูซอร์ส</a>
+    </article>
+
+    <h2>ทักมาได้</h2>
+    <nav class="contact" aria-label="ช่องทางติดต่อ">
+      <a href="https://github.com/saharatyokthuan">GitHub <span>github.com/saharatyokthuan</span></a>
+      <a href="mailto:saharatyokthuan@gmail.com">อีเมล <span>saharatyokthuan@gmail.com</span></a>
+      <a href="https://line.me/ti/p/EXpe9RS-fJ">LINE <span>เพิ่มเพื่อน</span></a>
+      <a href="https://www.linkedin.com/in/lik-arainah-05958a450">LinkedIn <span>lik-arainah</span></a>
+      <a href="https://www.tiktok.com/@saharat_cc">TikTok <span>@saharat_cc</span></a>
+      <a href="https://x.com/itsme_saharat">X <span>@itsme_saharat</span></a>
+      <a href="https://www.instagram.com/saharat_yok/">Instagram <span>@saharat_yok</span></a>
+      <a href="https://discord.com/users/743280483462283344">Discord <span>@zetxero</span></a>
+      <a href="https://discord.gg/JGbx7YKJAQ">เซิร์ฟเวอร์ Discord <span>zetxero</span></a>
+    </nav>
+
+    <footer>อย่ายอมแพ้ · <a href="https://github.com/saharatyokthuan">github.com/saharatyokthuan</a></footer>
+  </main>
+</body>
+</html>

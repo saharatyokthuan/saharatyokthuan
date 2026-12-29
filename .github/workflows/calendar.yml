@@ -1,0 +1,37 @@
+name: Refresh contribution calendar
+
+on:
+  schedule:
+    - cron: "20 1 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/build_calendar.py
+      - .github/workflows/calendar.yml
+
+permissions:
+  contents: write
+
+jobs:
+  calendar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build calendar SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/build_calendar.py
+
+      - name: Commit calendar if it changed
+        run: |
+          if git diff --quiet -- assets/calendar-light.svg assets/calendar-dark.svg; then
+            echo "Calendar is already current."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/calendar-light.svg assets/calendar-dark.svg
+          git commit -m "chore: refresh contribution calendar"
+          git push
