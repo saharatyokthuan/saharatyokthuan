@@ -1,0 +1,61 @@
+<svg width="1200" height="280" viewBox="0 0 1200 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B14" />
+      <stop offset="55%" stop-color="#0B1222" />
+      <stop offset="100%" stop-color="#090E1A" />
+    </linearGradient>
+    <radialGradient id="glow1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(980 70) rotate(135) scale(360 220)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(180 240) rotate(-25) scale(340 180)">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accentLine" x1="72" y1="0" x2="420" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="65%" stop-color="#818CF8" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-opacity="0.38" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="280" rx="18" fill="url(#bg)" />
+  <rect width="1200" height="280" rx="18" fill="url(#grid)" />
+  <rect width="1200" height="280" rx="18" fill="url(#glow1)" />
+  <rect width="1200" height="280" rx="18" fill="url(#glow2)" />
+  <rect x="0.75" y="0.75" width="1198.5" height="278.5" rx="17.25" stroke="#1E293B" stroke-width="1.5" />
+
+  <!-- Minimal geometric futuristic emblem on the right -->
+  <g opacity="0.9">
+    <polygon points="1030,66 1094,103 1094,177 1030,214 966,177 966,103" fill="none" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.5" />
+    <polygon points="1030,88 1075,114 1075,166 1030,192 985,166 985,114" fill="#0F172A" fill-opacity="0.6" stroke="#818CF8" stroke-opacity="0.6" stroke-width="1.2" />
+    <line x1="966" y1="103" x2="1030" y2="140" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1" />
+    <line x1="1094" y1="103" x2="1030" y2="140" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1" />
+    <line x1="1030" y1="140" x2="1030" y2="214" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1" />
+    <circle cx="1030" cy="140" r="5" fill="#38BDF8" />
+    <circle cx="1030" cy="66" r="2.5" fill="#38BDF8" />
+    <circle cx="1094" cy="177" r="2.5" fill="#818CF8" />
+    <circle cx="966" cy="177" r="2.5" fill="#818CF8" />
+  </g>
+
+  <!-- Top pill tag -->
+  <rect x="72" y="54" width="196" height="28" rx="14" fill="#0F172A" stroke="#1E293B" stroke-width="1" />
+  <circle cx="88" cy="68" r="3.5" fill="#38BDF8" />
+  <text x="100" y="72.5" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="1.4">@SAHARATYOKTHUAN</text>
+
+  <!-- Main Name -->
+  <text x="72" y="142" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="46" font-weight="700" letter-spacing="-0.8">Saharat Yokthuan</text>
+
+  <!-- Accent Divider -->
+  <rect x="72" y="162" width="348" height="2" rx="1" fill="url(#accentLine)" />
+
+  <!-- Subtitle -->
+  <text x="72" y="198" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="18" font-weight="400">Thai web apps · Python · Learning by building</text>
+
+  <!-- Subtle bottom metadata -->
+  <text x="72" y="232" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="1.2">THAILAND  //  JAVASCRIPT · PYTHON · HTML · CSS</text>
+</svg>
