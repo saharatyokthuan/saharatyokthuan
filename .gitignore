@@ -1,4 +1,2 @@
-# Local secrets
+.DS_Store
 .env
-.env.*
-!.env.example
