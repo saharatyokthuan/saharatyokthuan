@@ -19,7 +19,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg">
     <source media="(prefers-color-scheme: light)" srcset="light_mode.svg">
-    <img alt="Saharat Yokthuan (@saharatyokthuan) — GitHub profile" src="dark_mode.svg" width="960">
+    <img alt="Saharat Yokthuan (@saharatyokthuan) — GitHub profile" src="dark_mode.svg" width="100%">
   </picture>
 </p>
 
@@ -84,7 +84,7 @@
   <img src="https://img.shields.io/badge/-111111?style=flat-square&amp;logo=python&amp;logoColor=FFD43B" alt="Python" title="Python" height="32">
   <img src="https://img.shields.io/badge/-111111?style=flat-square&amp;logo=typescript&amp;logoColor=38BDF8" alt="TypeScript" title="TypeScript" height="32">
   <img src="https://img.shields.io/badge/-111111?style=flat-square&amp;logo=html5&amp;logoColor=E34F26" alt="HTML" title="HTML" height="32">
-  <img src="https://img.shields.io/badge/-111111?style=flat-square&amp;logo=css3&amp;logoColor=1572B6" alt="CSS" title="CSS" height="32">
+  <img src="https://img.shields.io/badge/-111111?style=flat-square&amp;logo=css&amp;logoColor=38BDF8" alt="CSS" title="CSS" height="32">
   <img src="https://img.shields.io/badge/-111111?style=flat-square&amp;logo=fastapi&amp;logoColor=009688" alt="FastAPI" title="FastAPI" height="32">
 </p>
 

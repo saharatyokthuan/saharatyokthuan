@@ -18,7 +18,7 @@ USER = "saharatyokthuan"
 NAME = "Saharat Yokthuan"
 JOINED_YEAR = 2026  # account created 2026-03-31
 W = 68  # info column width in characters
-SVG_WIDTH = 960
+SVG_WIDTH = 1120
 INFO_X = 430
 HERE = os.path.dirname(os.path.abspath(__file__))
 
