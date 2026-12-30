@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="965" height="239" viewBox="0 0 965 239" role="img" aria-label="ปฏิทินการมีส่วนร่วมบน GitHub">
 <rect width="965" height="239" rx="18" fill="#F3EBDD"/>
 <text x="36" y="38" fill="#1B2421" font-family="Georgia, serif" font-size="22">ปีที่ผ่านมาบน GitHub</text>
-<text x="36" y="60" fill="#6B6258" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13">233 contributions · last active 2026-12-26</text>
+<text x="36" y="60" fill="#6B6258" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13">235 contributions · last active 2026-12-30</text>
 <rect x="36" y="78" width="13" height="13" rx="3" fill="#E4D9C8"><title>2025-12-28: 0</title></rect>
 <rect x="36" y="95" width="13" height="13" rx="3" fill="#E4D9C8"><title>2025-12-29: 0</title></rect>
 <rect x="36" y="112" width="13" height="13" rx="3" fill="#E4D9C8"><title>2025-12-30: 0</title></rect>
@@ -366,9 +366,10 @@
 <rect x="903" y="146" width="13" height="13" rx="3" fill="#E4D9C8"><title>2026-12-24: 0</title></rect>
 <rect x="903" y="163" width="13" height="13" rx="3" fill="#E4D9C8"><title>2026-12-25: 0</title></rect>
 <rect x="903" y="180" width="13" height="13" rx="3" fill="#C9D7C4"><title>2026-12-26: 1</title></rect>
-<rect x="901" y="178" width="17" height="17" rx="4" fill="none" stroke="#C9842A" stroke-width="1.5"><animate attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite"/></rect>
 <rect x="920" y="78" width="13" height="13" rx="3" fill="#E4D9C8"><title>2026-12-27: 0</title></rect>
 <rect x="920" y="95" width="13" height="13" rx="3" fill="#E4D9C8"><title>2026-12-28: 0</title></rect>
 <rect x="920" y="112" width="13" height="13" rx="3" fill="#E4D9C8"><title>2026-12-29: 0</title></rect>
-<text x="36" y="223" fill="#6B6258" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12">อัปเดต 2026-12-29</text>
+<rect x="920" y="129" width="13" height="13" rx="3" fill="#C9D7C4"><title>2026-12-30: 2</title></rect>
+<rect x="918" y="127" width="17" height="17" rx="4" fill="none" stroke="#C9842A" stroke-width="1.5"><animate attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite"/></rect>
+<text x="36" y="223" fill="#6B6258" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12">อัปเดต 2026-12-30</text>
 </svg>
