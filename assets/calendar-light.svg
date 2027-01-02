@@ -373,5 +373,6 @@
 <rect x="918" y="127" width="17" height="17" rx="4" fill="none" stroke="#C9842A" stroke-width="1.5"><animate attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite"/></rect>
 <rect x="920" y="146" width="13" height="13" rx="3" fill="#E4D9C8"><title>2026-12-31: 0</title></rect>
 <rect x="920" y="163" width="13" height="13" rx="3" fill="#E4D9C8"><title>2027-01-01: 0</title></rect>
-<text x="36" y="223" fill="#6B6258" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12">อัปเดต 2027-01-01</text>
+<rect x="920" y="180" width="13" height="13" rx="3" fill="#E4D9C8"><title>2027-01-02: 0</title></rect>
+<text x="36" y="223" fill="#6B6258" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12">อัปเดต 2027-01-02</text>
 </svg>
